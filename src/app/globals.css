@@ -1,26 +1,182 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ── JioType Font Loading ──────────────────────────────────── */
+
+@font-face {
+  font-family: "JioType";
+  src: url("https://raw.githubusercontent.com/sunit1986/JioBharatIQ_Server/main/assets/fonts/woff2/JioTypeVarW05-Regular.woff2")
+    format("woff2");
+  font-weight: 100 500;
+  font-style: normal;
+  font-display: swap;
 }
+
+@font-face {
+  font-family: "JioType";
+  src: url("https://raw.githubusercontent.com/sunit1986/JioBharatIQ_Server/main/assets/fonts/woff2/JioTypeVarW05-Italic.woff2")
+    format("woff2");
+  font-weight: 100 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JioType";
+  src: url("https://raw.githubusercontent.com/sunit1986/JioBharatIQ_Server/main/assets/fonts/woff2/JioTypeW05-Medium.woff2")
+    format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JioType";
+  src: url("https://raw.githubusercontent.com/sunit1986/JioBharatIQ_Server/main/assets/fonts/woff2/JioTypeW05-Bold.woff2")
+    format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JioType";
+  src: url("https://raw.githubusercontent.com/sunit1986/JioBharatIQ_Server/main/assets/fonts/woff2/JioTypeW05-Black.woff2")
+    format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ── Tailwind v4 Theme Tokens ──────────────────────────────── */
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Font Family */
+  --font-jio: "JioType", sans-serif;
+
+  /* ── Primary (Purple) ── */
+  --color-primary-20: #f6f3ff;
+  --color-primary-30: #ede7ff;
+  --color-primary-40: #e4dbff;
+  --color-primary-50: #6d17ce;
+  --color-primary-60: #310064;
+  --color-primary-70: #13002d;
+
+  /* ── Secondary (Green-Teal) ── */
+  --color-secondary-20: #ddfef2;
+  --color-secondary-30: #c0fae6;
+  --color-secondary-40: #a6f4db;
+  --color-secondary-50: #00ad8b;
+  --color-secondary-60: #014c3b;
+  --color-secondary-70: #05100c;
+
+  /* ── Sparkle (Blue / AI) ── */
+  --color-sparkle-20: #ecf7ff;
+  --color-sparkle-30: #d8effe;
+  --color-sparkle-40: #c4e7ff;
+  --color-sparkle-50: #0078ad;
+  --color-sparkle-60: #004566;
+  --color-sparkle-70: #000f1a;
+
+  /* ── Neutral ── */
+  --color-neutral-white: #ffffff;
+  --color-neutral-20: #f5f5f5;
+  --color-neutral-30: #eeeeef;
+  --color-neutral-40: #e3e3e4;
+  --color-neutral-70: #3c4047;
+  --color-neutral-100: #0c0d10;
+
+  /* ── Semantic ── */
+  --color-error: #fa2f40;
+  --color-warning: #f06d0f;
+  --color-success: #25ab21;
+
+  /* ── Surface ── */
+  --color-surface-default: #ffffff;
+  --color-surface-ghost: #eeeeef;
+  --color-surface-ghost-icon: #ede7ff;
+  --color-surface-bold: #6d17ce;
+  --color-surface-minimal: #f5f5f5;
+  --color-surface-moderate: #e3e3e4;
+
+  /* ── Text ── */
+  --color-text-high: #0c0d10;
+  --color-text-low: rgba(12, 13, 16, 0.65);
+  --color-text-disabled: rgba(12, 13, 16, 0.38);
+  --color-text-on-bold: #ffffff;
+
+  /* ── Stroke ── */
+  --color-stroke-subtle: rgba(12, 13, 16, 0.12);
+  --color-stroke-minimal: rgba(12, 13, 16, 0.08);
+
+  /* ── Icon Colors (Primary) ── */
+  --color-icon-primary-light: #9c65fe;
+  --color-icon-primary-default: #6d17ce;
+  --color-icon-primary-dark: #3f007f;
+  --color-icon-primary-darkest: #22004a;
+
+  /* ── Icon Colors (Secondary) ── */
+  --color-icon-secondary-light: #028c70;
+  --color-icon-secondary-default: #028c70;
+  --color-icon-secondary-dark: #015947;
+  --color-icon-secondary-darkest: #072019;
+
+  /* ── Icon Colors (Sparkle) ── */
+  --color-icon-sparkle-light: #3596cc;
+  --color-icon-sparkle-default: #0078ad;
+  --color-icon-sparkle-dark: #004566;
+  --color-icon-sparkle-on-bold: #002a40;
+  --color-icon-sparkle-darkest: #013752;
+
+  /* ── Icon Colors (Neutral) ── */
+  --color-icon-neutral-light: #9c65fe;
+  --color-icon-neutral-default: #6d17ce;
+  --color-icon-neutral-dark: #3f007f;
+  --color-icon-neutral-darkest: #22004a;
+
+  /* ── Border Radius ── */
+  --radius-shape-xs: 4px;
+  --radius-shape-sm: 8px;
+  --radius-shape-md: 12px;
+  --radius-shape-lg: 16px;
+  --radius-shape-xl: 24px;
+  --radius-shape-4xl: 23px;
+  --radius-shape-pill: 999px;
+
+  /* ── Spacing ── */
+  --spacing-4xs: 2px;
+  --spacing-3xs: 4px;
+  --spacing-2xs: 6px;
+  --spacing-xs: 8px;
+  --spacing-s: 12px;
+  --spacing-base: 14px;
+  --spacing-m: 16px;
+  --spacing-l: 20px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 32px;
+  --spacing-3xl: 40px;
+  --spacing-4xl: 48px;
+  --spacing-huge: 64px;
+  --spacing-massive: 80px;
+
+  /* ── Elevation ── */
+  --shadow-elevation-0: none;
+  --shadow-elevation-1: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-elevation-2: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-elevation-3: 0 4px 16px rgba(0, 0, 0, 0.1);
+  --shadow-elevation-4: 0 8px 24px rgba(0, 0, 0, 0.12);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ── Base Styles ── */
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-jio);
+  color: var(--color-text-high);
+  background: var(--color-surface-default);
+  font-weight: 500;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
