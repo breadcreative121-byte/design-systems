@@ -11,7 +11,7 @@ const links = [
 export default function NavBar() {
   return (
     <nav className="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-stroke-subtle">
-      <div className="max-w-6xl mx-auto px-4 flex items-center justify-between h-14">
+      <div className="max-w-[1152px] mx-auto px-4 flex items-center justify-between h-14">
         <a href="#hero" className="text-base font-bold text-primary-50 shrink-0">
           JBIQ Design System
         </a>

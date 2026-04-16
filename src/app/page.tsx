@@ -32,14 +32,14 @@ export default function Home() {
 
       {/* ── Hero ── */}
       <section id="hero" className="bg-surface-bold py-16 sm:py-24">
-        <div className="max-w-6xl mx-auto px-4">
+        <div className="max-w-[1152px] mx-auto px-4">
           <p className="text-xs font-bold text-white/60 uppercase tracking-wider mb-3">
             Design System v1.0
           </p>
           <h1 className="text-[44px] sm:text-[52px] font-black text-white tracking-[-0.03em] leading-[1.05]">
             JBIQ Design System
           </h1>
-          <p className="mt-4 text-base sm:text-lg font-medium text-white/80 max-w-xl leading-relaxed">
+          <p className="mt-4 text-base sm:text-lg font-medium text-white/80 max-w-[576px] leading-relaxed">
             Visual language for a voice-first AI assistant. Calm, intelligent, and approachable
             &mdash; built on a deep purple primary with spacious, considered layout.
           </p>
@@ -57,7 +57,7 @@ export default function Home() {
         </div>
       </section>
 
-      <main className="max-w-6xl mx-auto px-4">
+      <main className="max-w-[1152px] mx-auto px-4">
         {/* ── Colors ── */}
         <section className="py-12 sm:py-16">
           <SectionHeading
@@ -266,7 +266,7 @@ export default function Home() {
 
       {/* ── Footer ── */}
       <footer className="border-t border-stroke-minimal mt-8">
-        <div className="max-w-6xl mx-auto px-4 py-8 flex items-center justify-between">
+        <div className="max-w-[1152px] mx-auto px-4 py-8 flex items-center justify-between">
           <p className="text-xs font-medium text-text-low">
             JBIQ Design System
           </p>
